@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammedismailxx8-arch.github.io/Mohammed-Portfolio/sitemap.xml
